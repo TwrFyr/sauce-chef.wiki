@@ -1,5 +1,65 @@
 # Sankaku Channel Info
 
+## Tagging possibilities
+
+[[/images/sank-chan-options.png]]
+
+### Order by [tags=]
+* Popularity [order:recently_voted]
+* Date (default) [<nothing>]
+* Quality [order:recently_voted]
+* Random [order:random]
+* Recently Favorited (needs logged in user)
+* Recently Voted (needs logged in user)
+
+### Date [tags=]
+* All time (default) [<nothing>]
+* Daily [date:29.03.2020]
+* Weekly [date:23.03.2020..29.03.2020]
+* Monthly [date:23.03.2020..29.03.2020]
+* specific date
+* specific period
+
+### Rating [tags=]
+* safe [rating:s]
+* questionable [rating:q]
+* explicit [rating:e]
+
+allows multiple ratings (inclusive or syntax)
+[tags=rating:s+rating:q+rating:e]
+
+### Threshold
+* 1-5 [tags=threshold:1]
+
+### Size [tags=]
+* Any (default) [nothing]
+* Large [large_filesize]
+* Huge [extremely_large_filesize]
+* Long [long_image]
+* Wallpaper [wallpaper]
+* 16:9 [16:9_aspect_ratio]
+* 4:3 [4:3_aspect_ratio]
+* 3:2 [3:2_aspect_ratio]
+* 1:1 [1:1_aspect_ratio]
+
+### File type [tags=]
+* any (default) [<nothing>]
+* video [file_type:video]
+* animated gif [file_type:gif]
+
+### Recommended for [tags=]
+* Username [recommended_for:<user>]
+* other post [recommended_for_post:<post_id>]
+### Favorited by [tags=]
+* Username [fav:TriFerd]
+
+### Uploaded by [tags=]
+* Username [user:TriFerd]
+
+### Post by ID [tags=]
+[post:<id>] (show post on site) [https://chan.sankakucomplex.com/post/show/<id>]
+---
+
 ## Tags (old API)
 
 POSTS
@@ -63,7 +123,3 @@ This action lets you vote for a post. You can only vote once per post per IP add
 If the call did not succeed, the following reasons are possible:
 - already voted You have already voted for this post.
 - invalid score You have supplied an invalid score.
-
-## Tagging possibilities
-
-[[/images/sank-chan-options.png]]
